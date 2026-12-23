@@ -14,6 +14,7 @@
 |  |
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/kirti930/DSA/tree/master/0424-longest-repeating-character-replacement) |
+| [2262-total-appeal-of-a-string](https://github.com/kirti930/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/kirti930/DSA/tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kirti930/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
@@ -21,6 +22,7 @@
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/kirti930/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [1816-truncate-sentence](https://github.com/kirti930/DSA/tree/master/1816-truncate-sentence) |
+| [2262-total-appeal-of-a-string](https://github.com/kirti930/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kirti930/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
@@ -46,4 +48,8 @@
 |  |
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/kirti930/DSA/tree/master/0424-longest-repeating-character-replacement) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2262-total-appeal-of-a-string](https://github.com/kirti930/DSA/tree/master/2262-total-appeal-of-a-string) |
 <!---LeetCode Topics End-->
