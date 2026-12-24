@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/kirti930/DSA/tree/master/0029-divide-two-integers) |
+| [0319-bulb-switcher](https://github.com/kirti930/DSA/tree/master/0319-bulb-switcher) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/kirti930/DSA/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 ## Bit Manipulation
 |  |
@@ -52,4 +53,8 @@
 |  |
 | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/kirti930/DSA/tree/master/2262-total-appeal-of-a-string) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/kirti930/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
