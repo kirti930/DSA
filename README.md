@@ -25,12 +25,14 @@
 | [0424-longest-repeating-character-replacement](https://github.com/kirti930/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0647-palindromic-substrings](https://github.com/kirti930/DSA/tree/master/0647-palindromic-substrings) |
 | [1816-truncate-sentence](https://github.com/kirti930/DSA/tree/master/1816-truncate-sentence) |
+| [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/kirti930/DSA/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2262-total-appeal-of-a-string](https://github.com/kirti930/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kirti930/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
 | ------- |
 | [0611-valid-triangle-number](https://github.com/kirti930/DSA/tree/master/0611-valid-triangle-number) |
+| [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/kirti930/DSA/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kirti930/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |
@@ -74,8 +76,17 @@
 | ------- |
 | [0611-valid-triangle-number](https://github.com/kirti930/DSA/tree/master/0611-valid-triangle-number) |
 | [0647-palindromic-substrings](https://github.com/kirti930/DSA/tree/master/0647-palindromic-substrings) |
+| [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/kirti930/DSA/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 ## Binary Search
 |  |
 | ------- |
 | [0611-valid-triangle-number](https://github.com/kirti930/DSA/tree/master/0611-valid-triangle-number) |
+## Stack
+|  |
+| ------- |
+| [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/kirti930/DSA/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/kirti930/DSA/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 <!---LeetCode Topics End-->
