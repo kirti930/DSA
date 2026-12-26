@@ -50,6 +50,7 @@
 | [0611-valid-triangle-number](https://github.com/kirti930/DSA/tree/master/0611-valid-triangle-number) |
 | [1816-truncate-sentence](https://github.com/kirti930/DSA/tree/master/1816-truncate-sentence) |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/kirti930/DSA/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
+| [2460-apply-operations-to-an-array](https://github.com/kirti930/DSA/tree/master/2460-apply-operations-to-an-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/kirti930/DSA/tree/master/2798-number-of-employees-who-met-the-target) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/kirti930/DSA/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/kirti930/DSA/tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
@@ -70,6 +71,7 @@
 ## Simulation
 |  |
 | ------- |
+| [2460-apply-operations-to-an-array](https://github.com/kirti930/DSA/tree/master/2460-apply-operations-to-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/kirti930/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
@@ -77,6 +79,7 @@
 | [0611-valid-triangle-number](https://github.com/kirti930/DSA/tree/master/0611-valid-triangle-number) |
 | [0647-palindromic-substrings](https://github.com/kirti930/DSA/tree/master/0647-palindromic-substrings) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/kirti930/DSA/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [2460-apply-operations-to-an-array](https://github.com/kirti930/DSA/tree/master/2460-apply-operations-to-an-array) |
 ## Binary Search
 |  |
 | ------- |
