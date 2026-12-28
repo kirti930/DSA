@@ -18,6 +18,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/kirti930/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [2262-total-appeal-of-a-string](https://github.com/kirti930/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3146-permutation-difference-between-two-strings](https://github.com/kirti930/DSA/tree/master/3146-permutation-difference-between-two-strings) |
+| [3162-find-the-number-of-good-pairs-i](https://github.com/kirti930/DSA/tree/master/3162-find-the-number-of-good-pairs-i) |
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/kirti930/DSA/tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kirti930/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/kirti930/DSA/tree/master/3842-toggle-light-bulbs) |
@@ -56,6 +57,7 @@
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/kirti930/DSA/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
 | [2460-apply-operations-to-an-array](https://github.com/kirti930/DSA/tree/master/2460-apply-operations-to-an-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/kirti930/DSA/tree/master/2798-number-of-employees-who-met-the-target) |
+| [3162-find-the-number-of-good-pairs-i](https://github.com/kirti930/DSA/tree/master/3162-find-the-number-of-good-pairs-i) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/kirti930/DSA/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/kirti930/DSA/tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
 | [3842-toggle-light-bulbs](https://github.com/kirti930/DSA/tree/master/3842-toggle-light-bulbs) |
