@@ -18,6 +18,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/kirti930/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [2262-total-appeal-of-a-string](https://github.com/kirti930/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2325-decode-the-message](https://github.com/kirti930/DSA/tree/master/2325-decode-the-message) |
+| [2367-number-of-arithmetic-triplets](https://github.com/kirti930/DSA/tree/master/2367-number-of-arithmetic-triplets) |
 | [3146-permutation-difference-between-two-strings](https://github.com/kirti930/DSA/tree/master/3146-permutation-difference-between-two-strings) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/kirti930/DSA/tree/master/3162-find-the-number-of-good-pairs-i) |
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/kirti930/DSA/tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
@@ -57,6 +58,7 @@
 | [0611-valid-triangle-number](https://github.com/kirti930/DSA/tree/master/0611-valid-triangle-number) |
 | [1816-truncate-sentence](https://github.com/kirti930/DSA/tree/master/1816-truncate-sentence) |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/kirti930/DSA/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
+| [2367-number-of-arithmetic-triplets](https://github.com/kirti930/DSA/tree/master/2367-number-of-arithmetic-triplets) |
 | [2460-apply-operations-to-an-array](https://github.com/kirti930/DSA/tree/master/2460-apply-operations-to-an-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/kirti930/DSA/tree/master/2798-number-of-employees-who-met-the-target) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/kirti930/DSA/tree/master/3162-find-the-number-of-good-pairs-i) |
@@ -89,6 +91,7 @@
 | [0611-valid-triangle-number](https://github.com/kirti930/DSA/tree/master/0611-valid-triangle-number) |
 | [0647-palindromic-substrings](https://github.com/kirti930/DSA/tree/master/0647-palindromic-substrings) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/kirti930/DSA/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [2367-number-of-arithmetic-triplets](https://github.com/kirti930/DSA/tree/master/2367-number-of-arithmetic-triplets) |
 | [2460-apply-operations-to-an-array](https://github.com/kirti930/DSA/tree/master/2460-apply-operations-to-an-array) |
 ## Binary Search
 |  |
@@ -106,4 +109,8 @@
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/kirti930/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Enumeration
+|  |
+| ------- |
+| [2367-number-of-arithmetic-triplets](https://github.com/kirti930/DSA/tree/master/2367-number-of-arithmetic-triplets) |
 <!---LeetCode Topics End-->
