@@ -61,6 +61,7 @@
 |  |
 | ------- |
 | [0611-valid-triangle-number](https://github.com/kirti930/DSA/tree/master/0611-valid-triangle-number) |
+| [1389-create-target-array-in-the-given-order](https://github.com/kirti930/DSA/tree/master/1389-create-target-array-in-the-given-order) |
 | [1816-truncate-sentence](https://github.com/kirti930/DSA/tree/master/1816-truncate-sentence) |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/kirti930/DSA/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
 | [2367-number-of-arithmetic-triplets](https://github.com/kirti930/DSA/tree/master/2367-number-of-arithmetic-triplets) |
@@ -91,6 +92,7 @@
 ## Simulation
 |  |
 | ------- |
+| [1389-create-target-array-in-the-given-order](https://github.com/kirti930/DSA/tree/master/1389-create-target-array-in-the-given-order) |
 | [2460-apply-operations-to-an-array](https://github.com/kirti930/DSA/tree/master/2460-apply-operations-to-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/kirti930/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/kirti930/DSA/tree/master/3894-traffic-signal-color) |
