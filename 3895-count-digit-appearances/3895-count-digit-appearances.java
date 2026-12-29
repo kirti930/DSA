@@ -1,0 +1,12 @@
+class Solution {
+    public int countDigitOccurrences(int[] nums, int digit) {
+        int c=0;
+        for(int x:nums){
+            while(x>0){
+                if(x%10==digit) c++;
+                x/=10;
+            }
+        }
+        return c;
+    }
+}
