@@ -12,6 +12,7 @@
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/kirti930/DSA/tree/master/0029-divide-two-integers) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/kirti930/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Hash Table
 |  |
 | ------- |
@@ -64,6 +65,7 @@
 | [3162-find-the-number-of-good-pairs-i](https://github.com/kirti930/DSA/tree/master/3162-find-the-number-of-good-pairs-i) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/kirti930/DSA/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/kirti930/DSA/tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/kirti930/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3842-toggle-light-bulbs](https://github.com/kirti930/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/kirti930/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Sliding Window
@@ -75,6 +77,7 @@
 | ------- |
 | [0647-palindromic-substrings](https://github.com/kirti930/DSA/tree/master/0647-palindromic-substrings) |
 | [2262-total-appeal-of-a-string](https://github.com/kirti930/DSA/tree/master/2262-total-appeal-of-a-string) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/kirti930/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Brainteaser
 |  |
 | ------- |
@@ -113,4 +116,16 @@
 |  |
 | ------- |
 | [2367-number-of-arithmetic-triplets](https://github.com/kirti930/DSA/tree/master/2367-number-of-arithmetic-triplets) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/kirti930/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/kirti930/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/kirti930/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
