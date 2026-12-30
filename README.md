@@ -41,6 +41,7 @@
 | [2053-kth-distinct-string-in-an-array](https://github.com/kirti930/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/kirti930/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2325-decode-the-message](https://github.com/kirti930/DSA/tree/master/2325-decode-the-message) |
+| [2957-remove-adjacent-almost-equal-characters](https://github.com/kirti930/DSA/tree/master/2957-remove-adjacent-almost-equal-characters) |
 | [3146-permutation-difference-between-two-strings](https://github.com/kirti930/DSA/tree/master/3146-permutation-difference-between-two-strings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kirti930/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/kirti930/DSA/tree/master/3894-traffic-signal-color) |
@@ -50,6 +51,7 @@
 | [0611-valid-triangle-number](https://github.com/kirti930/DSA/tree/master/0611-valid-triangle-number) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/kirti930/DSA/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/kirti930/DSA/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [2957-remove-adjacent-almost-equal-characters](https://github.com/kirti930/DSA/tree/master/2957-remove-adjacent-almost-equal-characters) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kirti930/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |
@@ -96,6 +98,7 @@
 | ------- |
 | [0647-palindromic-substrings](https://github.com/kirti930/DSA/tree/master/0647-palindromic-substrings) |
 | [2262-total-appeal-of-a-string](https://github.com/kirti930/DSA/tree/master/2262-total-appeal-of-a-string) |
+| [2957-remove-adjacent-almost-equal-characters](https://github.com/kirti930/DSA/tree/master/2957-remove-adjacent-almost-equal-characters) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/kirti930/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Brainteaser
 |  |
