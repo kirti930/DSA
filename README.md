@@ -86,6 +86,7 @@
 | [2460-apply-operations-to-an-array](https://github.com/kirti930/DSA/tree/master/2460-apply-operations-to-an-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/kirti930/DSA/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/kirti930/DSA/tree/master/2956-find-common-elements-between-two-arrays) |
+| [3151-special-array-i](https://github.com/kirti930/DSA/tree/master/3151-special-array-i) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/kirti930/DSA/tree/master/3162-find-the-number-of-good-pairs-i) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/kirti930/DSA/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/kirti930/DSA/tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
