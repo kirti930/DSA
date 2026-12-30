@@ -47,6 +47,7 @@
 | [3146-permutation-difference-between-two-strings](https://github.com/kirti930/DSA/tree/master/3146-permutation-difference-between-two-strings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kirti930/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/kirti930/DSA/tree/master/3894-traffic-signal-color) |
+| [3921-score-validator](https://github.com/kirti930/DSA/tree/master/3921-score-validator) |
 ## Greedy
 |  |
 | ------- |
@@ -94,6 +95,7 @@
 | [3683-earliest-time-to-finish-one-task](https://github.com/kirti930/DSA/tree/master/3683-earliest-time-to-finish-one-task) |
 | [3842-toggle-light-bulbs](https://github.com/kirti930/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3895-count-digit-appearances](https://github.com/kirti930/DSA/tree/master/3895-count-digit-appearances) |
+| [3921-score-validator](https://github.com/kirti930/DSA/tree/master/3921-score-validator) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/kirti930/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Sliding Window
 |  |
@@ -117,6 +119,7 @@
 | [2460-apply-operations-to-an-array](https://github.com/kirti930/DSA/tree/master/2460-apply-operations-to-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/kirti930/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/kirti930/DSA/tree/master/3894-traffic-signal-color) |
+| [3921-score-validator](https://github.com/kirti930/DSA/tree/master/3921-score-validator) |
 ## Two Pointers
 |  |
 | ------- |
