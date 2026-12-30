@@ -47,12 +47,14 @@
 |  |
 | ------- |
 | [0611-valid-triangle-number](https://github.com/kirti930/DSA/tree/master/0611-valid-triangle-number) |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/kirti930/DSA/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/kirti930/DSA/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kirti930/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |
 | ------- |
 | [0611-valid-triangle-number](https://github.com/kirti930/DSA/tree/master/0611-valid-triangle-number) |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/kirti930/DSA/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kirti930/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/kirti930/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Counting
@@ -69,6 +71,7 @@
 | [1389-create-target-array-in-the-given-order](https://github.com/kirti930/DSA/tree/master/1389-create-target-array-in-the-given-order) |
 | [1748-sum-of-unique-elements](https://github.com/kirti930/DSA/tree/master/1748-sum-of-unique-elements) |
 | [1816-truncate-sentence](https://github.com/kirti930/DSA/tree/master/1816-truncate-sentence) |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/kirti930/DSA/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/kirti930/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/kirti930/DSA/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
 | [2367-number-of-arithmetic-triplets](https://github.com/kirti930/DSA/tree/master/2367-number-of-arithmetic-triplets) |
@@ -108,6 +111,7 @@
 | ------- |
 | [0611-valid-triangle-number](https://github.com/kirti930/DSA/tree/master/0611-valid-triangle-number) |
 | [0647-palindromic-substrings](https://github.com/kirti930/DSA/tree/master/0647-palindromic-substrings) |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/kirti930/DSA/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/kirti930/DSA/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2367-number-of-arithmetic-triplets](https://github.com/kirti930/DSA/tree/master/2367-number-of-arithmetic-triplets) |
 | [2460-apply-operations-to-an-array](https://github.com/kirti930/DSA/tree/master/2460-apply-operations-to-an-array) |
