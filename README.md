@@ -91,6 +91,7 @@
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/kirti930/DSA/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/kirti930/DSA/tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/kirti930/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+| [3683-earliest-time-to-finish-one-task](https://github.com/kirti930/DSA/tree/master/3683-earliest-time-to-finish-one-task) |
 | [3842-toggle-light-bulbs](https://github.com/kirti930/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3895-count-digit-appearances](https://github.com/kirti930/DSA/tree/master/3895-count-digit-appearances) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/kirti930/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
