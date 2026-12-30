@@ -19,6 +19,7 @@
 |  |
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/kirti930/DSA/tree/master/0424-longest-repeating-character-replacement) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kirti930/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/kirti930/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2325-decode-the-message](https://github.com/kirti930/DSA/tree/master/2325-decode-the-message) |
 | [2367-number-of-arithmetic-triplets](https://github.com/kirti930/DSA/tree/master/2367-number-of-arithmetic-triplets) |
@@ -35,6 +36,7 @@
 | [0647-palindromic-substrings](https://github.com/kirti930/DSA/tree/master/0647-palindromic-substrings) |
 | [1816-truncate-sentence](https://github.com/kirti930/DSA/tree/master/1816-truncate-sentence) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/kirti930/DSA/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kirti930/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/kirti930/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2325-decode-the-message](https://github.com/kirti930/DSA/tree/master/2325-decode-the-message) |
 | [3146-permutation-difference-between-two-strings](https://github.com/kirti930/DSA/tree/master/3146-permutation-difference-between-two-strings) |
@@ -55,6 +57,7 @@
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kirti930/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/kirti930/DSA/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kirti930/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Array
@@ -63,6 +66,7 @@
 | [0611-valid-triangle-number](https://github.com/kirti930/DSA/tree/master/0611-valid-triangle-number) |
 | [1389-create-target-array-in-the-given-order](https://github.com/kirti930/DSA/tree/master/1389-create-target-array-in-the-given-order) |
 | [1816-truncate-sentence](https://github.com/kirti930/DSA/tree/master/1816-truncate-sentence) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kirti930/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/kirti930/DSA/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
 | [2367-number-of-arithmetic-triplets](https://github.com/kirti930/DSA/tree/master/2367-number-of-arithmetic-triplets) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/kirti930/DSA/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
