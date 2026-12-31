@@ -6,6 +6,7 @@
 | ------- |
 | [0029-divide-two-integers](https://github.com/kirti930/DSA/tree/master/0029-divide-two-integers) |
 | [0319-bulb-switcher](https://github.com/kirti930/DSA/tree/master/0319-bulb-switcher) |
+| [1780-check-if-number-is-a-sum-of-powers-of-three](https://github.com/kirti930/DSA/tree/master/1780-check-if-number-is-a-sum-of-powers-of-three) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/kirti930/DSA/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/kirti930/DSA/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3894-traffic-signal-color](https://github.com/kirti930/DSA/tree/master/3894-traffic-signal-color) |
